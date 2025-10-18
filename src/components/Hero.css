@@ -1,0 +1,13 @@
+.hero-section {
+  position: fixed;           /* Stays fixed in the viewport */
+  top: 0;
+  left: 0;
+  width: 100vw;              /* Full width */
+  height: 100vh;             /* Full height of viewport */
+  display: flex;
+  justify-content: center;   /* Center horizontally */
+  align-items: center;       /* Center vertically */
+  background: linear-gradient(135deg, #007bff, #6610f2);
+  color: white;
+  z-index: 1000;             /* Keep above other elements */
+}
